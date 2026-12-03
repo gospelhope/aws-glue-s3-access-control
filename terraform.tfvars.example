@@ -1,0 +1,5 @@
+aws_region               = "us-east-1"
+glue_role_name           = "example-glue-role"
+bronze_bucket_name       = "example-bronze-bucket"
+silver_bucket_name       = "example-silver-bucket"
+glue_needs_silver_delete = false

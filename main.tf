@@ -1,4 +1,4 @@
-# S3 access example adapted from my Module 6 IAM review.
+# Restrict Glue access to source and output S3 buckets.
 # This policy attaches to an existing Glue IAM role. It does not create any S3 buckets.
 
 terraform {
